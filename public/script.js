@@ -56,7 +56,8 @@
                     shift2: '558198765702' // Adriana
                 },
                 riomar: {
-                    shift1: '558183229594', //Amanda Riomar
+                    shift1: '558187560788', //Kika
+                    // shift1: '558183229594', //Amanda Riomar
                     // shift2: '558184299355' // Marilia
                     // shift2: '558194190965' // Renata
                     shift2: '558187127458' //Marcela
