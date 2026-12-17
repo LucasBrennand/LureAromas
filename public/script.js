@@ -42,56 +42,53 @@ document.addEventListener('DOMContentLoaded', function () {
         }
     }
 
-    // ===============================
-    // WHATSAPP LINKS
-    // ===============================
-    function updateWhatsAppLinks() {
 
-        // Contatos (mantidos para uso futuro)
-        const numbers = {
-            kika: '558187560788',
+// ===============================
+// WHATSAPP LINKS
+// ===============================
+function updateWhatsAppLinks() {
 
-            tamarineira: {
-                shift1: '558196620788', // Georgia
-                shift2: '5581983060227' // Amanda FC
-            },
+    // Contatos mantidos para uso futuro
+    const numbers = {
+        kika: '558187560788',
 
-            plaza: {
-                shift1: '558194190965', // Renata
-                shift2: '558198765702'  // Adriana
-            },
+        luisa: '5581988738687',
 
-            riomar: {
-                shift1: '558187560788', // Kika
-                shift2: '558187127458'  // Marcela
-            }
-        };
+        tamarineira: {
+            shift1: '558196620788', // Georgia
+            shift2: '5581983060227' // Amanda FC
+        },
 
-        const whatsappLinks = document.querySelectorAll('#Contato .contato-info-card ul li a');
+        plaza: {
+            shift1: '558194190965', // Renata
+            shift2: '558198765702'  // Adriana
+        },
 
-        if (whatsappLinks.length >= 4) {
-
-            // ===============================
-            // TAMARINEIRA -> KIKA
-            // ===============================
-            whatsappLinks[1].href =
-                `https://wa.me/${numbers.kika}?text=Ol%C3%A1%21%20Eu%20gostaria%20de%20falar%20com%20uma%20atendente%20da%20L%27ure%20Aromas%20na%20unidade%20de%20Tamarineira%20(Ferreira%20Costa).`;
-
-            // ===============================
-            // PLAZA -> KIKA
-            // ===============================
-            whatsappLinks[2].href =
-                `https://wa.me/${numbers.kika}?text=Ol%C3%A1%21%20Eu%20gostaria%20de%20falar%20com%20uma%20atendente%20da%20L%27ure%20Aromas%20na%20unidade%20do%20Plaza%20Shopping.`;
-
-            // ===============================
-            // RIOMAR -> KIKA
-            // ===============================
-            whatsappLinks[3].href =
-                `https://wa.me/${numbers.kika}?text=Ol%C3%A1%21%20Eu%20gostaria%20de%20falar%20com%20uma%20atendente%20da%20L%27ure%20Aromas%20na%20unidade%20do%20Riomar%20Shopping.`;
+        riomar: {
+            shift1: '558187560788', // Kika
+            shift2: '558187127458'  // Marcela
         }
-    }
+    };
 
-    updateWhatsAppLinks();
+    const whatsappLinks = document.querySelectorAll('#Contato .contato-info-card ul li a');
+
+    if (whatsappLinks.length >= 4) {
+
+        // TAMARINEIRA -> LUISA
+        whatsappLinks[1].href =
+            `https://wa.me/${numbers.luisa}?text=Ol%C3%A1%21%20Eu%20gostaria%20de%20falar%20com%20uma%20atendente%20da%20L%27ure%20Aromas%20na%20unidade%20de%20Tamarineira%20(Ferreira%20Costa).`;
+
+        // PLAZA -> LUISA
+        whatsappLinks[2].href =
+            `https://wa.me/${numbers.luisa}?text=Ol%C3%A1%21%20Eu%20gostaria%20de%20falar%20com%20uma%20atendente%20da%20L%27ure%20Aromas%20na%20unidade%20do%20Plaza%20Shopping.`;
+
+        // RIOMAR -> LUISA
+        whatsappLinks[3].href =
+            `https://wa.me/${numbers.luisa}?text=Ol%C3%A1%21%20Eu%20gostaria%20de%20falar%20com%20uma%20atendente%20da%20L%27ure%20Aromas%20na%20unidade%20do%20Riomar%20Shopping.`;
+    }
+}
+
+updateWhatsAppLinks();
 
     // ===============================
     // FADE-IN SECTIONS
